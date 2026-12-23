@@ -12,7 +12,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="t6rHSh2ftdAMdsQA3l24-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="天马运动" vertex="1">
+        <mxCell id="t6rHSh2ftdAMdsQA3l24-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="tmyd" vertex="1">
           <mxGeometry height="37" width="114" x="172" y="223.5" as="geometry" />
         </mxCell>
         <mxCell id="t6rHSh2ftdAMdsQA3l24-5" edge="1" parent="1" source="t6rHSh2ftdAMdsQA3l24-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="t6rHSh2ftdAMdsQA3l24-1">
